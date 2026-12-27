@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>Sahig Delivery, Moving and Garbage Disposal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Delivery, moving and garbage disposal from Vancouver to Chilliwack. Load the truck online, send your list and get a price, or call (778) 956-7287.">
+<meta name="robots" content="max-snippet:-1, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sahig Delivery, Moving and Garbage Disposal">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="You point. We carry.">
+<meta property="og:description" content="Delivery, moving and garbage disposal by one crew.">
+<meta name="theme-color" content="#0c0d0b">
+<link rel="icon" type="image/svg+xml" href="logo/sahig-delivery-icon-dark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MovingCompany","name":"Sahig Delivery, Moving and Garbage Disposal Service","description":"Delivery, moving and garbage disposal across Metro Vancouver and the Fraser Valley.","parentOrganization":{"@type":"Organization","name":"Sahig Design and Build","legalName":"Sahig Floors and More Ltd.","url":"https://sahig.ca/"},"telephone":"+1-778-956-7287","email":"admin@sahig.ca","address":{"@type":"PostalAddress","streetAddress":"31053 Peardonville Rd","addressLocality":"Abbotsford","addressRegion":"BC","postalCode":"V2T 6K4","addressCountry":"CA"},"areaServed":[{"@type":"City","name":"Abbotsford, BC"},{"@type":"City","name":"Langley, BC"},{"@type":"City","name":"Chilliwack, BC"},{"@type":"City","name":"Mission, BC"},{"@type":"City","name":"Maple Ridge, BC"},{"@type":"City","name":"Pitt Meadows, BC"},{"@type":"City","name":"New Westminster, BC"},{"@type":"City","name":"Vancouver, BC"},{"@type":"City","name":"Burnaby, BC"},{"@type":"City","name":"Surrey, BC"},{"@type":"City","name":"Richmond, BC"},{"@type":"City","name":"Delta, BC"},{"@type":"City","name":"White Rock, BC"},{"@type":"City","name":"North Vancouver, BC"},{"@type":"City","name":"West Vancouver, BC"},{"@type":"City","name":"Coquitlam, BC"},{"@type":"City","name":"Port Coquitlam, BC"},{"@type":"City","name":"Port Moody, BC"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Delivery"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Moving"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Garbage disposal"}}]}}
+</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body class="blue">
+<a class="skip" href="#spaces">Skip to our services</a>
+<header>
+  <a class="mark" href="#top" aria-label="Sahig Delivery, Moving and Garbage Disposal"><img src="logo/sahig-delivery-wordmark-dark.svg" alt="" width="115" height="34"><span aria-hidden="true">Delivery, Moving<br>and Disposal</span></a>
+  <nav aria-label="Main"><a href="#delivery">Delivery</a><a href="#moving">Moving</a><a href="#garbage">Garbage disposal</a><a href="#planner">Load the truck</a><a href="#ask">What to send</a></nav>
+  <a class="btn go" href="#quote-area">Get a price</a>
+</header>
+
+<main id="top">
+<section id="hero">
+  <img src="img/hero.webp" srcset="img/hero-s.webp 1200w, img/hero.webp 2400w" sizes="100vw" width="2400" height="1350" fetchpriority="high" alt="Illustration of the white, gold and black Sahig truck at dusk with its ramp down and a warm light on inside">
+  <p class="credit">Illustration</p>
+  <div class="say">
+    <h1>You point. We carry.</h1>
+    <p>Delivery, moving and garbage disposal, all by one crew.</p>
+    <p class="cta"><a class="btn big go" href="#planner">Load the truck</a><a class="line" href="tel:+17789567287">Call (778) 956-7287</a></p>
+  </div>
+</section>
+
+<div id="story">
+  <div class="track" aria-hidden="true"><div id="stage"><canvas id="room"></canvas></div></div>
+  <section class="step first"><div>
+    <h2>Scroll to start the truck</h2>
+    <p>One truck, one crew, three kinds of work.</p>
+  </div></section>
+  <section class="step close" id="delivery"><div>
+    <h2>Delivered to the door</h2>
+    <p>Appliances, furniture and boxes, brought off the truck and up to your home.</p>
+    <p class="cta"><a class="btn big go" href="#quote-area" data-service="Delivery">Book a delivery</a></p>
+  </div></section>
+  <section class="step close" id="moving"><div>
+    <h2>Moved in one go</h2>
+    <p>Big pieces go in first, against the cab. Boxes fill the gaps so nothing slides.</p>
+    <p class="cta"><a class="btn big go" href="#quote-area" data-service="Moving">Plan my move</a></p>
+  </div></section>
+  <section class="step close" id="garbage"><div>
+    <h2>Garbage, gone</h2>
+    <p>Old furniture, bags and scrap go up the ramp and out of your way.</p>
+    <p class="cta"><a class="btn big go" href="#quote-area" data-service="Garbage disposal">Clear my garbage</a></p>
+  </div></section>
+  <section class="step"><div>
+    <h2>And you get your space back</h2>
+    <p>Now try it with your own things.</p>
+  </div></section>
+  <section class="step close pick" id="planner"><div>
+    <h2>Load the truck</h2>
+    <fieldset id="job"><legend class="vh">Kind of job</legend>
+      <label><input type="radio" name="job" id="j-moving" value="Moving" checked><span>Moving</span></label>
+      <label><input type="radio" name="job" id="j-delivery" value="Delivery"><span>Delivery</span></label>
+      <label><input type="radio" name="job" id="j-garbage" value="Garbage disposal"><span>Garbage</span></label>
+    </fieldset>
+    <div id="items" role="group" aria-label="Tap to add things to the truck"></div>
+    <div id="meter" aria-hidden="true"><i></i></div>
+    <p id="full" role="status"></p>
+    <p class="cta"><a class="btn big go" href="#quote-area" id="send">Get a price for this list</a></p>
+    <p class="note">A rough guide using a truck about 14 feet long inside.</p>
+  </div></section>
+</div>
+
+<div id="rest">
+<section id="spaces" aria-label="Delivery and moving">
+  <article><img src="img/delivery.webp" srcset="img/delivery-s.webp 900w, img/delivery.webp 1440w" sizes="(max-width:860px) 130vw, 65vw" width="1440" height="1080" loading="lazy" alt="Illustration of a mover wheeling a tall carton to an open front door in the evening"><p class="credit">Illustration</p>
+    <div><h2>Delivery</h2><p>From the store, the warehouse or a friend's garage to your door.</p>
+    <a class="btn big go" href="#quote-area" data-service="Delivery">Book a delivery</a></div></article>
+  <article><img src="img/moving.webp" srcset="img/moving-s.webp 900w, img/moving.webp 1440w" sizes="(max-width:860px) 130vw, 65vw" width="1440" height="1080" loading="lazy" alt="Illustration of a living room on moving day, with a wrapped sofa and stacked boxes"><p class="credit">Illustration</p>
+    <div><h2>Moving</h2><p>One heavy piece or everything you own.</p>
+    <a class="btn big go" href="#quote-area" data-service="Moving">Plan my move</a></div></article>
+</section>
+
+<section id="clear" aria-labelledby="clear-t">
+  <div class="pic"><img src="img/garage-clear.webp" srcset="img/garage-clear-s.webp 1200w, img/garage-clear.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" alt="Illustration of the same garage with the unwanted things gone, leaving bikes, winter tires and shelves">
+    <div class="full"><img src="img/garage-full.webp" srcset="img/garage-full-s.webp 1200w, img/garage-full.webp 1920w" sizes="100vw" width="1920" height="1080" loading="lazy" alt="Illustration of a home garage with an old couch, mattress, television, rolled carpet and garbage bags piled on the floor"></div>
+    <button type="button" id="wipe" role="slider" aria-label="Slide to clear the garage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="58"><i></i></button>
+    <p class="credit">Illustration, not a past job</p></div>
+  <div class="under"><h2 id="clear-t">Garbage disposal</h2><p>Drag the line to clear the garage. Then send us a photo of yours.</p><a class="btn big go" href="#quote-area" data-service="Garbage disposal">Clear my garbage</a></div>
+</section>
+
+<section class="band" id="ask">
+  <h2>What to send us</h2>
+  <p class="lede">The more we know, the closer the price. A few photos from your phone are plenty.</p>
+  <div class="cols">
+    <div><h3>For a delivery</h3><ul><li>Where it's waiting <span>Store, warehouse or home address, and the order number if there is one</span></li><li>The biggest piece <span>Rough height, width and weight</span></li><li>The way in <span>Stairs, elevator, narrow doors</span></li></ul></div>
+    <div><h3>For a move</h3><ul><li>Both addresses <span>And which floor each one is on</span></li><li>Your big pieces <span>Beds, sofas, appliances, anything fragile</span></li><li>The day you want <span>And a second choice if you have one</span></li></ul></div>
+    <div><h3>For garbage</h3><ul><li>A photo of the pile <span>Stand back so we can see all of it</span></li><li>What's in it <span>Furniture, bags, wood, metal, appliances</span></li><li>Where it sits <span>Garage, basement, yard or curb</span></li></ul></div>
+  </div>
+</section>
+
+<section class="band split">
+  <div>
+    <h2>Good to know</h2>
+    <dl>
+      <dt>Can you move me and take the garbage too?</dt><dd>Yes. Choose "More than one" in the form and tell us about both, so we can plan them together.</dd>
+      <dt>How do I get a price?</dt><dd>Load the truck above or write a list, add your addresses, and send it. We'll reply with a price.</dd>
+      <dt>I don't know how much I have. Is that a problem?</dt><dd>No. Send photos of each room or of the pile, and we'll work it out.</dd>
+      <dt>Are you the same Sahig that renovates homes?</dt><dd>We're its sister business. For drawings, renovations and floors, visit <a href="https://sahig.ca/">Sahig Design and Build</a>.</dd>
+    </dl>
+  </div>
+  <div class="first-ask">
+    <h2>Ask us before you load these</h2>
+    <ul><li>Paint, solvents and other chemicals</li><li>Propane tanks and fuel</li><li>Car batteries</li><li>Drywall or tile that may contain asbestos</li></ul>
+    <p>They need special handling, so tell us about them first.</p>
+  </div>
+</section>
+
+<section class="band" id="areas">
+  <h2>From Vancouver to Chilliwack</h2>
+  <p class="lede">We're based in Abbotsford and work across the region.</p>
+  <div class="cols">
+    <div><h3>Fraser Valley</h3><p>Abbotsford, Langley, Chilliwack, Mission, Maple Ridge, Pitt Meadows, New Westminster</p></div>
+    <div><h3>Metro Vancouver</h3><p>Vancouver, Burnaby, Surrey, Richmond, Delta, White Rock, North Vancouver, West Vancouver, Coquitlam, Port Coquitlam, Port Moody</p></div>
+  </div>
+</section>
+
+<section class="band" id="quote-area">
+  <div>
+    <h2>What needs to go?</h2>
+    <p>Tell us what it is and where it's going. We'll come back with a price.</p>
+    <address>
+      <a class="call" href="tel:+17789567287">(778) 956-7287</a>
+      <a href="mailto:admin@sahig.ca">admin@sahig.ca</a>
+      <a href="mailto:mark@sahig.ca">mark@sahig.ca</a>
+      <a href="mailto:marvin@sahig.ca">marvin@sahig.ca</a>
+      <span>31053 Peardonville Rd<br>Abbotsford, BC V2T 6K4</span>
+    </address>
+  </div>
+  <form id="quote">
+    <fieldset id="q-service"><legend>What do you need?</legend>
+      <label><input type="radio" name="service" id="s-delivery" value="Delivery"><span>Delivery</span></label>
+      <label><input type="radio" name="service" id="s-moving" value="Moving" checked><span>Moving</span></label>
+      <label><input type="radio" name="service" id="s-garbage" value="Garbage disposal"><span>Garbage disposal</span></label>
+      <label><input type="radio" name="service" id="s-more" value="More than one"><span>More than one</span></label></fieldset>
+    <label for="q-name">Full name</label><input id="q-name" name="name" autocomplete="name" required>
+    <div class="two"><div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
+    <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div></div>
+    <div class="two"><div><label for="q-from" id="q-from-l">Pick up from</label><input id="q-from" name="from" placeholder="Address or city"></div>
+    <div id="to"><label for="q-to">Take it to</label><input id="q-to" name="to" placeholder="Address or city"></div></div>
+    <label for="q-date">Day you'd like</label><input id="q-date" name="date" type="date">
+    <label for="q-details">What are we carrying?</label><textarea id="q-details" name="details" rows="4" placeholder="The big pieces, how many boxes or bags, any stairs"></textarea>
+    <label for="q-photos">Photos, if you have them</label><input id="q-photos" name="photos" type="file" accept="image/*" multiple>
+    <button class="btn big go">Get my price</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+<footer>
+  <img src="logo/sahig-delivery-logo-dark.svg" alt="Sahig Delivery, Moving and Garbage Disposal" width="260" height="138" loading="lazy">
+  <nav aria-label="Footer"><a href="#delivery">Delivery</a><a href="#moving">Moving</a><a href="#garbage">Garbage disposal</a><a href="#planner">Load the truck</a><a href="#quote-area">Get a price</a><a href="https://sahig.ca/">Sahig Design and Build</a></nav>
+  <p>31053 Peardonville Rd, Abbotsford, BC V2T 6K4. <a href="tel:+17789567287">(778) 956-7287</a>, <a href="mailto:admin@sahig.ca">admin@sahig.ca</a><br>© 2026 Sahig Delivery, Moving and Garbage Disposal Service.</p>
+</footer>
+</div>
+</main>
+<div id="keep" aria-hidden="true"><span>Keep scrolling</span><i></i><b></b></div>
+<div id="bar"><a href="tel:+17789567287">Call</a><a class="btn go" href="#quote-area">Get a price</a></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
