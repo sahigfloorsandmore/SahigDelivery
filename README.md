@@ -1,6 +1,6 @@
 # Sahig Delivery, Moving and Garbage Disposal
 
-The website for Sahig Delivery, Moving and Garbage Disposal Service. It is separate from the Sahig Design and Build site.
+The website for Sahig Delivery, Moving and Garbage Disposal Service. It is separate from the Sahig Design and Construction site.
 
 It is a plain website with no build step: upload the files as they are to any web host.
 
