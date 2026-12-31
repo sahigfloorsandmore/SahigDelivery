@@ -19,5 +19,5 @@ To see it on your computer, run `python3 -m http.server` in this folder and open
 ## Before it goes live
 
 - The price form does not send yet. It needs a form service or a mail script on the host.
-- Hours, web address and postal code are still to be confirmed.
+- Hours and web address are still to be confirmed.
 - The photos are computer-made illustrations and are labelled that way. Replace them with real truck and crew photos.
