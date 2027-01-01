@@ -30,7 +30,7 @@ header nav{display:flex;gap:26px;margin-left:auto}header nav a{text-decoration:n
 #hero::after{content:"";position:absolute;inset:68px 0 0;z-index:-1;background:linear-gradient(90deg,#0c0d0be0,#0c0d0b8c 32%,#0c0d0b00 62%),linear-gradient(#0c0d0b00 60%,#0c0d0bb0)}
 #hero .credit{top:auto;bottom:14px}
 .say{position:absolute;left:var(--gut);bottom:max(6vh,32px);width:min(46vw,720px)}
-.say h1{font-size:clamp(54px,min(7.4vw,15vh),136px);line-height:.92;letter-spacing:-.06em}.say p{margin-top:24px;font-size:21px;line-height:1.45;max-width:34ch}.say p.cta{max-width:none;margin-top:30px}
+.say .hook{margin:0;max-width:none;font-size:clamp(54px,min(7.4vw,15vh),136px);font-weight:500;line-height:.92;letter-spacing:-.06em;text-wrap:balance}.say h1{margin-top:24px;max-width:24ch;font-size:clamp(24px,2.2vw,34px);line-height:1.15;letter-spacing:-.03em}.say p:not(.hook){margin-top:14px;font-size:21px;line-height:1.45;max-width:34ch}.say p.cta:not(.hook){max-width:none;margin-top:30px}
 
 /* the truck */
 .track{position:absolute;inset:0}
@@ -68,7 +68,7 @@ header nav{display:flex;gap:26px;margin-left:auto}header nav a{text-decoration:n
 #spaces img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 #spaces article::after{content:"";position:absolute;inset:0;background:linear-gradient(#0c0d0b00 25%,#0c0d0be6 82%)}
 #spaces article>div{position:relative;z-index:1;padding:clamp(24px,4vw,60px) clamp(24px,4vw,60px) clamp(28px,4vw,56px) var(--gut)}#spaces article+article>div{padding-left:clamp(24px,4vw,60px)}
-#spaces h2{font-size:clamp(44px,5.6vw,92px)}#spaces p:not(.credit){margin:16px 0 28px;font-size:21px;max-width:32ch}
+#spaces h2{font-size:clamp(44px,5.6vw,92px)}#spaces p:not(.credit,.cta){margin:16px 0 28px;font-size:21px;max-width:32ch}
 @media(hover:hover) and (min-width:861px){#spaces article:hover,#spaces article:focus-within{flex:1.45}#spaces article:hover img{transform:scale(1.05)}}
 /* garbage disposal: drag the line to clear the garage */
 #clear{--at:50%;position:relative;background:var(--night);color:#fff;border-top:6px solid var(--night)}
@@ -109,7 +109,7 @@ input[type=file]{padding:10px 12px;color:transparent}#q-photos input{margin-top:
 @media(min-width:861px) and (max-height:800px){.pick>div{padding:20px 24px}.pick h2{font-size:30px}#job{margin-top:12px}.pick .btn.big{min-height:50px;font-size:17px}.step p.note{margin-top:8px}#meter{margin-top:12px}}
 @media(max-width:860px){
   #hero{height:auto;min-height:calc(100svh);padding:0;display:flex;flex-direction:column}#hero>img{position:relative;inset:auto;margin-top:60px;height:50svh;object-position:72% 60%}#hero::after{inset:auto 0 0;top:calc(60px + 50svh - 120px);height:121px;background:linear-gradient(#0c0d0b00,var(--night))}#hero .credit{bottom:auto;top:74px}
-  .say{position:relative;left:auto;bottom:auto;width:auto;padding:8px var(--gut) 34px;margin-top:-20px}.say h1{font-size:clamp(50px,15.6vw,104px)}.say p{margin-top:16px;font-size:19px}.say p.cta{margin-top:22px}.say .btn{width:100%}
+  .say{position:relative;left:auto;bottom:auto;width:auto;padding:8px var(--gut) 34px;margin-top:-20px}.say .hook{font-size:clamp(50px,15.6vw,104px)}.say h1{margin-top:16px}.say p:not(.hook){margin-top:12px;font-size:19px}.say p.cta:not(.hook){margin-top:22px}.say .btn{width:100%}
   #delivery,#moving,#garbage,#planner{scroll-margin-top:calc(-85svh - 76px)}.step{padding:0 0 54px;min-height:185svh}.step.first{min-height:110svh}.step>div,.close>div{width:100%;padding:20px var(--gut) 26px;border-radius:0;border-width:1px 0 0;background:#0c0d0bf7}.step p{margin-top:10px;font-size:18px}.step .cta{margin-top:16px}
   .step.pick{padding-bottom:0}.pick>div{padding:16px var(--gut) 18px}.pick h2{font-size:28px}#job{margin-top:10px}#items{gap:6px;margin-top:8px}#items button{min-height:44px;font-size:15px}.more{padding:0 10px}#meter{margin-top:10px}.step p#full{font-size:16px;margin-top:5px}.pick .cta{margin-top:10px}.pick .btn.big{min-height:50px;font-size:17px;width:100%}.step p.note{margin-top:6px;font-size:13px}
   #keep{left:0;right:0;bottom:0;height:54px;justify-content:center;border-radius:0;transform:translateY(100%)}#keep.up{transform:none}
@@ -121,3 +121,13 @@ input[type=file]{padding:10px 12px;color:transparent}#q-photos input{margin-top:
 @media(max-width:560px){body{font-size:17px}header{gap:12px;height:60px}.mark{gap:10px}.mark img{height:36px}.mark span{font-size:11px;padding-left:10px}header .btn{min-height:42px;padding:0 14px}header .btn::after{display:none}#stage{top:60px;height:calc(100svh - 60px)}.btn.big{padding:0 20px}.two{grid-template-columns:minmax(0,1fr);gap:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}#keep i,#clear.sweep{animation:none}}
 @media(max-width:860px) and (max-height:760px){#items{grid-template-columns:1fr 1fr;gap:4px}#items button{font-size:14px;min-height:42px}.pick h2{font-size:22px}#job span{min-height:42px;font-size:14px}.pick>div{padding-top:12px}.step p.note{display:none}}
+/* pages for one service each: delivery/, moving/, garbage-disposal/ */
+.top{display:grid;grid-template-columns:1fr 1fr;min-height:min(86vh,820px);padding-top:68px;color:#fff}
+.top>div:first-child{align-self:center;padding:48px clamp(28px,4vw,64px) 56px var(--side)}.top h1{font-size:clamp(38px,4.3vw,70px)}.top p:not(.crumb,.credit){margin-top:22px;font-size:21px;max-width:36ch}.top p.cta:not(.crumb){max-width:none;margin-top:32px}
+.crumb{margin-bottom:18px;font-size:16px;color:#e6d3a8}.crumb a{display:inline-block;padding:8px 0}
+.shot{position:relative}.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header nav [aria-current]{color:var(--gold)}
+.page .cols p{margin-top:16px}.page .band>dl{max-width:820px}
+.how{counter-reset:n;margin-top:28px}.how li{counter-increment:n;position:relative;padding:18px 0 18px 54px;border-top:1px solid var(--rule)}.how li::before{content:counter(n);position:absolute;left:0;top:14px;font-size:30px;font-weight:600;line-height:1.2;color:var(--copper)}.how b{display:block;font-size:21px;font-weight:600;letter-spacing:-.02em}.how span{display:block;max-width:52ch;color:#4a4840}
+.ask-now{color:#fff;background:var(--panel)}.ask-now .cta{margin-top:30px}.ask-now .also{margin-top:26px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:60px}.top>div:first-child{padding:28px var(--gut) 36px}.shot{order:-1;height:38svh}}

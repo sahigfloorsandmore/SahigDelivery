@@ -81,6 +81,9 @@ document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('cli
 // The form asks only for what that job needs.
 function askFor(v) { $('#to').hidden = v === 'Garbage disposal'; $('#q-from-l').textContent = v === 'Garbage disposal' ? 'Where is it?' : 'Pick up from'; }
 $('#q-service').addEventListener('change', e => askFor(e.target.value));
+// The service pages link here as ?service=moving, so the form opens on the right job.
+const asked = { delivery: 'Delivery', moving: 'Moving', 'garbage-disposal': 'Garbage disposal' }[new URLSearchParams(location.search).get('service')];
+if (asked) pickService(asked);
 showLoad();
 
 // Garage slider: drag to clear it out.

@@ -6,7 +6,9 @@ It is a plain website with no build step: upload the files as they are to any we
 
 | File | What it is |
 | --- | --- |
-| `index.html` | All the words on the page |
+| `index.html` | All the words on the homepage |
+| `delivery/`, `moving/`, `garbage-disposal/` | One page for each service. The top menu and footer are repeated in each, so change them in all four pages |
+| `sitemap.xml`, `robots.txt` | The list of pages for Google and Bing. Add a new page here too |
 | `style.css` | Colours, type and layout |
 | `app.js` | Scrolling, the "Load the truck" planner, the garage slider and the form |
 | `scene.js` | The 3D truck |
