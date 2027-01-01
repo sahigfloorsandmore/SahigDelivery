@@ -23,3 +23,7 @@ To see it on your computer, run `python3 -m http.server` in this folder and open
 - The price form sends to the lead center on sahig.ca, where each lead is marked as Delivery. It works only after this site's web address is set there: in Hostinger, open the sahig.ca app, add the environment variable `DELIVERY_SITE_URL` with the value `https://delivery.sahig.ca`, and redeploy. Until then the form asks people to call.
 - The web address is https://delivery.sahig.ca, hosted as a static website (no build command). Hours are still to be confirmed.
 - The photos are computer-made illustrations and are labelled that way. Replace them with real truck and crew photos.
+
+## After changing style.css or app.js
+
+Browsers keep these two files for a week. Change the number after `?v=` in all four pages (`index.html`, `delivery/`, `moving/`, `garbage-disposal/`) so visitors get the new version straight away.
