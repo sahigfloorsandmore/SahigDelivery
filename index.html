@@ -6,7 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Delivery, moving and garbage disposal from Vancouver to Chilliwack. Load the truck online, send your list and get a price, or call (778) 956-7287.">
 <meta name="robots" content="max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://delivery.sahig.ca/">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://delivery.sahig.ca/">
+<meta property="og:image" content="https://delivery.sahig.ca/img/hero.webp">
 <meta property="og:site_name" content="Sahig Delivery, Moving and Garbage Disposal">
 <meta property="og:locale" content="en_CA">
 <meta property="og:title" content="You point. We carry.">
@@ -18,7 +21,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MovingCompany","name":"Sahig Delivery, Moving and Garbage Disposal Service","description":"Delivery, moving and garbage disposal across Metro Vancouver and the Fraser Valley.","parentOrganization":{"@type":"Organization","name":"Sahig Design and Construction","legalName":"Sahig Floors and More Ltd.","url":"https://sahig.ca/"},"telephone":"+1-778-956-7287","email":"admin@sahig.ca","address":{"@type":"PostalAddress","streetAddress":"31053 Peardonville Rd","addressLocality":"Abbotsford","addressRegion":"BC","postalCode":"V2T 6K7","addressCountry":"CA"},"areaServed":[{"@type":"City","name":"Abbotsford, BC"},{"@type":"City","name":"Langley, BC"},{"@type":"City","name":"Chilliwack, BC"},{"@type":"City","name":"Mission, BC"},{"@type":"City","name":"Maple Ridge, BC"},{"@type":"City","name":"Pitt Meadows, BC"},{"@type":"City","name":"New Westminster, BC"},{"@type":"City","name":"Vancouver, BC"},{"@type":"City","name":"Burnaby, BC"},{"@type":"City","name":"Surrey, BC"},{"@type":"City","name":"Richmond, BC"},{"@type":"City","name":"Delta, BC"},{"@type":"City","name":"White Rock, BC"},{"@type":"City","name":"North Vancouver, BC"},{"@type":"City","name":"West Vancouver, BC"},{"@type":"City","name":"Coquitlam, BC"},{"@type":"City","name":"Port Coquitlam, BC"},{"@type":"City","name":"Port Moody, BC"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Delivery"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Moving"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Garbage disposal"}}]}}
+{"@context":"https://schema.org","@type":"MovingCompany","name":"Sahig Delivery, Moving and Garbage Disposal Service","url":"https://delivery.sahig.ca/","description":"Delivery, moving and garbage disposal across Metro Vancouver and the Fraser Valley.","parentOrganization":{"@type":"Organization","name":"Sahig Design and Construction","legalName":"Sahig Floors and More Ltd.","url":"https://sahig.ca/"},"telephone":"+1-778-956-7287","email":"admin@sahig.ca","address":{"@type":"PostalAddress","streetAddress":"31053 Peardonville Rd","addressLocality":"Abbotsford","addressRegion":"BC","postalCode":"V2T 6K7","addressCountry":"CA"},"areaServed":[{"@type":"City","name":"Abbotsford, BC"},{"@type":"City","name":"Langley, BC"},{"@type":"City","name":"Chilliwack, BC"},{"@type":"City","name":"Mission, BC"},{"@type":"City","name":"Maple Ridge, BC"},{"@type":"City","name":"Pitt Meadows, BC"},{"@type":"City","name":"New Westminster, BC"},{"@type":"City","name":"Vancouver, BC"},{"@type":"City","name":"Burnaby, BC"},{"@type":"City","name":"Surrey, BC"},{"@type":"City","name":"Richmond, BC"},{"@type":"City","name":"Delta, BC"},{"@type":"City","name":"White Rock, BC"},{"@type":"City","name":"North Vancouver, BC"},{"@type":"City","name":"West Vancouver, BC"},{"@type":"City","name":"Coquitlam, BC"},{"@type":"City","name":"Port Coquitlam, BC"},{"@type":"City","name":"Port Moody, BC"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Delivery"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Moving"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Garbage disposal"}}]}}
 </script>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 </head>
@@ -153,16 +156,18 @@
       <label><input type="radio" name="service" id="s-moving" value="Moving" checked><span>Moving</span></label>
       <label><input type="radio" name="service" id="s-garbage" value="Garbage disposal"><span>Garbage disposal</span></label>
       <label><input type="radio" name="service" id="s-more" value="More than one"><span>More than one</span></label></fieldset>
-    <label for="q-name">Full name</label><input id="q-name" name="name" autocomplete="name" required>
-    <div class="two"><div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div>
-    <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div></div>
-    <div class="two"><div><label for="q-from" id="q-from-l">Pick up from</label><input id="q-from" name="from" placeholder="Address or city"></div>
-    <div id="to"><label for="q-to">Take it to</label><input id="q-to" name="to" placeholder="Address or city"></div></div>
+    <label for="q-name">Full name</label><input id="q-name" maxlength="120" name="name" autocomplete="name" required>
+    <div class="two"><div><label for="q-phone">Phone</label><input id="q-phone" maxlength="40" name="phone" type="tel" autocomplete="tel" required></div>
+    <div><label for="q-email">Email</label><input id="q-email" maxlength="200" name="email" type="email" autocomplete="email"></div></div>
+    <div class="two"><div><label for="q-from" id="q-from-l">Pick up from</label><input id="q-from" maxlength="200" name="from" placeholder="Address or city"></div>
+    <div id="to"><label for="q-to">Take it to</label><input id="q-to" maxlength="200" name="to" placeholder="Address or city"></div></div>
     <label for="q-date">Day you'd like</label><input id="q-date" name="date" type="date">
-    <label for="q-details">What are we carrying?</label><textarea id="q-details" name="details" rows="4" placeholder="The big pieces, how many boxes or bags, any stairs"></textarea>
-    <label for="q-photos">Photos, if you have them</label><input id="q-photos" name="photos" type="file" accept="image/*" multiple>
+    <label for="q-details">What are we carrying?</label><textarea id="q-details" maxlength="4000" name="details" rows="4" placeholder="The big pieces, how many boxes or bags, any stairs"></textarea>
+    <div id="q-photos"><label for="q-files">Photos, if you have them</label><input id="q-files" type="file" accept="image/*" multiple aria-describedby="q-hint"><p id="q-hint">Up to 6. Only our team can see them.</p><ul hidden></ul></div>
+    <div hidden><label for="q-website">Leave this empty</label><input id="q-website" name="website" tabindex="-1" autocomplete="off"></div>
     <button class="btn big go">Get my price</button>
     <p id="sent" role="status"></p>
+    <p class="fine">We use your details to answer you and plan the job. <a href="https://sahig.ca/privacy">Privacy</a></p>
   </form>
 </section>
 
